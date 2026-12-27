@@ -1,0 +1,29 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"  # keeps the menu where a visitor picks light or dark
+showErrorDetails = "none"  # visitors get a plain message; the full error goes to the server log
+
+[server]
+maxUploadSize = 200
+
+[theme]
+font = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&display=swap, sans-serif"
+baseRadius = "2px"
+buttonRadius = "2px"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#2B3138"
+backgroundColor = "#E6E9EC"
+secondaryBackgroundColor = "#F3F5F6"
+textColor = "#1D2126"
+borderColor = "#C3C9CF"
+
+[theme.dark]
+primaryColor = "#C9D0D6"
+backgroundColor = "#1E2227"
+secondaryBackgroundColor = "#292E34"
+textColor = "#E6E9EC"
+borderColor = "#434A52"

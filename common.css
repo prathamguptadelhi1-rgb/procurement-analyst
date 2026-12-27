@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+#w, #p { --ink: var(--st-text-color); --page: var(--st-background-color); --line: var(--st-border-color); --soft: var(--st-secondary-background-color);
+  --quiet: light-dark(#59626B, #A3ACB5); --red: light-dark(#B4232A, #D9544D); --mark: light-dark(#6B7580, #8E98A1); --track: light-dark(#D5DADE, #343A41);
+  font-family: var(--st-font), sans-serif; font-size: 15px; line-height: 1.45; color: var(--ink); }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+h1, h2, p, dl, dd, ol, ul, figure { margin: 0; padding: 0; }
+h1 { font-stretch: 82%; font-weight: 650; letter-spacing: -.012em; line-height: 1.06; }
+h2 { font-size: 1.15rem; font-weight: 600; margin-bottom: .5rem; }
+.quiet { color: var(--quiet); padding: .8rem 0; }
+
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 400; color: var(--quiet); font-size: .87rem; padding: 0 .9rem .35rem 0; border-bottom: 1px solid var(--line); white-space: nowrap; vertical-align: bottom; }
+th button:hover, .more:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+th i { font-style: normal; display: inline-block; width: 1em; }
+td { padding: .5rem .9rem .5rem 0; border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent); white-space: nowrap; }
+td.text { max-width: 19rem; overflow: hidden; text-overflow: ellipsis; }
+td.wide { white-space: normal; min-width: 12rem; }
+td:first-child { font-weight: 500; }
+:is(th, td):is(.num, .pct, .money, .price, .signed, .change, .date) { text-align: right; }
+th:is(.num, .pct, .money, .price, .signed, .change, .date) i { width: .6em; }
+td.bar { min-width: 11rem; width: 22%; }
+td.bar b { display: inline-block; width: 6.4rem; font-weight: 500; }
+.track { display: inline-block; width: calc(100% - 6.6rem); height: 7px; background: var(--track); vertical-align: 1px; }
+.track i { display: block; height: 100%; background: var(--mark); }
+tr.pick { cursor: pointer; }
+tr.pick:hover td { background: var(--soft); }
+tr.pick:focus-visible { outline-offset: -2px; }
+.more { color: var(--quiet); padding: .8rem 0; }
